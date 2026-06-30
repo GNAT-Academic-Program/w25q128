@@ -1,0 +1,17 @@
+name = "w25q128"
+description = ""
+version = "0.1.0-dev"
+
+authors = ["Your Name"]
+maintainers = ["Your Name <example@example.com>"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+[[depends-on]]
+nor_flash_generic = "*"
+machine_types = "*"
+
+[[pins]]
+nor_flash_generic = { url = "https://github.com/GNAT-Academic-Program/nor_flash_generic.git", branch = "main" }
+machine_types = { url = "https://github.com/GNAT-Academic-Program/machine_types.git", branch = "main" }
